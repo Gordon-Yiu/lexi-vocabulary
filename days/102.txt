@@ -1,0 +1,1 @@
+monitor=監督器|mood=心情|digital=數字顯示的|peak=山峰|shock=震動|priest=祭司|retire=隱居|severe=嚴格的|missile=發射物|psychological=心理學的

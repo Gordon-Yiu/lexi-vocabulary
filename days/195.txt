@@ -1,0 +1,1 @@
+hostage=人質|cancel=取消|generous=慷慨的|expertise=專家意見|constitution=構成|bath=沐浴|productive=能生產的|destination=目的地|bias=偏見|magnitude=巨大

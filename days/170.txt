@@ -1,0 +1,1 @@
+export=輸出品|evil=邪惡|corridor=走廊|curve=曲線|counsel=商議|slope=傾斜|presidency=總統職權|integrity=正直|medal=獎牌|integrate=綜合

@@ -1,0 +1,1 @@
+greet=問候|compound=混合物|logic=邏輯|invent=發明|magic=魔術|sponsor=保證人|ritual=儀式|bare=赤裸的|secondary=中級的|superior=長者

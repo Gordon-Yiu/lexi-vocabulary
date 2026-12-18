@@ -1,0 +1,1 @@
+entrance=入口|oven=烤箱|storage=儲存器|shelter=庇護所|nowhere=無處|profession=職業|regardless=不管|comprehensive=廣泛的|convert=皈依者|controversy=論爭

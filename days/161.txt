@@ -1,0 +1,1 @@
+alliance=聯盟|tunnel=隧道|architect=建築師|reinforce=加強|cognitive=認知的|couch=長沙發|remark=評論|collective=集體的|courage=勇氣|virtue=德行

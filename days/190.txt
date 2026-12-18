@@ -1,0 +1,1 @@
+resume=重新開始|invisible=看不見的|detective=偵探|acquisition=獲得|conscious=有意識的|decent=有分寸的|poster=海報|rescue=援救|oral=口試|scare=驚嚇

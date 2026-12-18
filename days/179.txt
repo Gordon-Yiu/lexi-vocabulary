@@ -1,0 +1,1 @@
+strain=緊張|temple=聖堂|peaceful=平靜的|harm=傷害|pond=池塘|limb=四肢|drift=漂流物|consult=商討|uncomfortable=不舒服的|trigger=觸發器

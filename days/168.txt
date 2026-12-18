@@ -1,0 +1,1 @@
+combat=爭鬥|slam=砰然聲|ethical=倫理的|pill=藥丸|harsh=粗糙的|evident=顯然的|subtle=敏銳的|closet=壁櫥|surgeon=外科醫生|physics=物理學

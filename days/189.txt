@@ -1,0 +1,1 @@
+envelope=信封|spouse=配偶|clerk=辦事員|attraction=吸引|mild=溫和的|fluid=液體|carve=雕刻|elevator=電梯|dedicate=獻出|identical=同一的

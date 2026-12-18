@@ -1,0 +1,1 @@
+prescription=處方|carrier=運送者|sanction=核準|everyday=每天的|weekly=週刊|civilian=平民|admire=讚美|shore=海岸|widespread=充分伸展的|charity=慈悲

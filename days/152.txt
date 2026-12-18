@@ -1,0 +1,1 @@
+float=漂流物|flame=火焰|register=暫存器|anticipate=預期|edition=版本|dominant=佔優勢的|wander=遊蕩|legacy=祖先傳下來之物|cope=競爭|blade=葉片

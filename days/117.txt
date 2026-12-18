@@ -1,0 +1,1 @@
+historian=歷史學家|giant=巨人|label=標籤|dealer=經銷商|refugee=難民|assign=分配|minor=未成年人|depth=深度|ingredient=成分|award=獎品
