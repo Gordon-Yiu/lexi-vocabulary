@@ -1,0 +1,1 @@
+aspect=外觀|tiny=很少的|lift=舉起|folk=人們|comment=註解|average=平均|failure=失敗|procedure=程序|technique=技巧|belief=信念

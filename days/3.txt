@@ -1,0 +1,1 @@
+control=控制|education=教育|interest=興趣|former=從前的|leader=領導者|finally=最後|whole=全部|remain=保持|relationship=關係|level=水平

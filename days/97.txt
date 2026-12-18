@@ -1,0 +1,1 @@
+joint=連線處|resistance=抵抗力|error=錯誤|joke=笑話|manufacturer=製造業者|pack=包裹|pose=姿勢|grand=莊重的|sale=出售|practical=實際的

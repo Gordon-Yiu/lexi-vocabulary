@@ -1,0 +1,1 @@
+elect=當選人|reduction=減少|resolve=決定|transition=轉變|foundation=基礎|print=列印|formal=正式的|rarely=很少地|dust=灰塵|atmosphere=大氣

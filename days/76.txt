@@ -1,0 +1,1 @@
+hero=英雄|ocean=海洋|rare=稀罕的|debt=債務|stretch=伸展|fashion=流行|variable=易變的事物|topic=主題|reference=參考|secret=祕密

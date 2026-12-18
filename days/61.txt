@@ -1,0 +1,1 @@
+farmer=農夫|enemy=敵人|commitment=委託|software=軟體|metal=金屬|planet=行星|somehow=不知何故|breath=呼吸|balance=平衡|adopt=採用

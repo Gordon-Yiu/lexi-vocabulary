@@ -1,0 +1,1 @@
+test=測試|official=官員|figure=數字|product=產品|director=主管|technology=技術|player=競賽者|project=計劃|choose=選擇|activity=活動

@@ -1,0 +1,1 @@
+tool=工具|deliver=遞送|complete=完全的|reader=讀者|obviously=顯而易見地|status=狀態|vehicle=交通工具|scale=刻度|resident=居民|tradition=傳說

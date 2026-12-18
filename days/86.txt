@@ -1,0 +1,1 @@
+payment=付款|proper=適當的|king=國王|escape=逃亡|asset=資產|personality=個性|acquire=獲得|reject=被拒之人|assess=估定|column=專欄

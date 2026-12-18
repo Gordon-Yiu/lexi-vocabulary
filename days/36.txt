@@ -1,0 +1,1 @@
+conflict=戰鬥|department=部門|judge=法官|replace=代替|attitude=態度|refer=提交|conduct=行為|encourage=鼓勵|strike=罷工|battle=戰役

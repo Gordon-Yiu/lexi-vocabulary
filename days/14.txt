@@ -1,0 +1,1 @@
+choice=選擇|common=通常的|rule=規則|author=作家|rise=上升|recently=最近|concern=關心|risk=冒險|likely=有可能的|race=種族

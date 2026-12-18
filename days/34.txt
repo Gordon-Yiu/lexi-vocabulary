@@ -1,0 +1,1 @@
+finger=手指|alone=孤獨的|collection=收集|item=專案|budget=預算|tend=走向|address=住址|professional=專業人才|discussion=討論|suffer=遭受

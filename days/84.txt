@@ -1,0 +1,1 @@
+household=一家人|rural=鄉下的|emphasize=強調|succeed=成功|criminal=罪犯|sector=扇形|invest=投資|engineer=工程師|experiment=實驗|wheel=輪子

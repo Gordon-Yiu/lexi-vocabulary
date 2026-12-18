@@ -1,0 +1,1 @@
+memory=記憶|design=設計|firm=公司|trial=審判|skill=技術|rock=巖石|cold=感冒|various=不同的|impact=衝擊|professor=教授

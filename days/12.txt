@@ -1,0 +1,1 @@
+period=時期|available=可利用的|deal=交易|agency=代理機構|increase=增加|medical=醫生|private=私人的|opportunity=機會|movement=運動|population=人口

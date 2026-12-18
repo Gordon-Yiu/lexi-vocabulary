@@ -1,0 +1,1 @@
+real=真的|reach=伸出|death=死亡|experience=經歷|require=需要|result=結果|perhaps=也許|policy=政策|effort=努力|military=軍隊

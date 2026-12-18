@@ -1,0 +1,1 @@
+youth=年輕|tour=旅遊|bone=骨頭|negative=否定|dangerous=危險的|context=上下文|committee=委員會|location=位置|influence=影響力|religion=宗教

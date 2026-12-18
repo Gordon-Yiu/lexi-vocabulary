@@ -1,0 +1,1 @@
+attempt=嘗試|wood=木材|normal=常態|presence=出席|crisis=危機|vision=視覺|district=區域|band=帶子|independent=獨立自主者|distance=距離

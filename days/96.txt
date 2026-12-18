@@ -1,0 +1,1 @@
+symptom=症狀|preserve=保護|ordinary=平常的|opposite=相對的|discipline=訓練|numerous=很多的|discovery=發現|quote=引用|reply=答覆|stream=水流

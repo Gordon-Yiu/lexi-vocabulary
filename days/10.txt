@@ -1,0 +1,1 @@
+chance=機會|federal=聯邦的|phone=電話|patient=病人|space=位置|certain=確定的|organization=組織|special=專輯|movie=電影|culture=文化

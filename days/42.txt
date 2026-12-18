@@ -1,0 +1,1 @@
+stone=石頭|previous=早先的|refuse=拒絕|apartment=房間|prison=監獄|element=元件|spot=汙點|strength=力量|express=快車|reporter=記者

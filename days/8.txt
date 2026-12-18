@@ -1,0 +1,1 @@
+record=記錄|support=支持|evidence=根據|century=世紀|describe=描述|event=事件|type=型別|value=價值|attention=注意|image=影像

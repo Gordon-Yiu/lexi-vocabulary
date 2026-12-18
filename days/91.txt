@@ -1,0 +1,1 @@
+unable=不能的|dramatic=戲劇性的|desert=沙漠|silent=沉默的|description=描述|initiative=主動行動|request=請求|graduate=畢業生|selection=選擇|territory=領土

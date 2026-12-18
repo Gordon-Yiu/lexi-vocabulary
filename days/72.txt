@@ -1,0 +1,1 @@
+soil=土壤|solve=解決|extent=範圍|investigate=調查|contrast=差別|branch=樹枝|ultimately=最後|user=使用者|equal=相等的|forth=往前

@@ -1,0 +1,1 @@
+speed=速率|grab=抓握|background=背景|engage=答應|intelligence=智力|active=活躍的|editor=編者|wine=葡萄酒|document=檔案|remind=提醒

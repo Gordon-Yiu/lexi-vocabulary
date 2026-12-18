@@ -1,0 +1,1 @@
+determine=決定|amount=總數|success=成功|benefit=利益|wonder=奇蹟|fund=基金|stock=樹幹|trade=貿易|physical=身體的|protect=防衛

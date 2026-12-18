@@ -1,0 +1,1 @@
+package=包裹|hardly=剛剛|museum=博物館|truly=真實地|visitor=參觀者|crew=全體人員|locate=找出|content=內容|muscle=肌肉|emergency=緊急狀況

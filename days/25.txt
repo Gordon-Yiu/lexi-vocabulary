@@ -1,0 +1,1 @@
+compare=比較|truth=事實|sort=種類|claim=要求|crime=犯罪|authority=權力|strategy=戰略|hang=懸掛|network=網路|cell=單元

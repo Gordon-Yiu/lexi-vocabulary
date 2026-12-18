@@ -1,0 +1,1 @@
+adult=成人|discover=發現|owner=擁有者|institution=機構|sexual=性的|weapon=武器|stuff=原料|peace=和平|camera=照相機|specific=特效藥

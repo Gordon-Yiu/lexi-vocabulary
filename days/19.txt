@@ -1,0 +1,1 @@
+degree=程度|attack=攻擊|artist=藝術家|treatment=治療|message=訊息|election=選舉|character=個性|particularly=特別|pretty=漂亮的|shoot=射擊

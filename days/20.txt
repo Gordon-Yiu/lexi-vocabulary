@@ -1,0 +1,1 @@
+resource=資源|exactly=確切地|approach=接近|sign=符號|argue=提出理由|thus=如此|indicate=顯示|save=救球|ability=能力|growth=生長
